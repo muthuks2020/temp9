@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Data Audit Log — One View</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-logo"><img src="appasamy-logo.png" alt="Appasamy Associates"></span>
+      <div>
+        <div class="brand-title">Master Data Audit Log</div>
+        <div class="brand-sub">Every change to a segment, category, family, group, subgroup or product in Odoo — what changed, where, and how much</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="page" id="page">
+
+  <!-- Filters: above everything they control -->
+  <section class="filters" aria-label="Filters">
+    <div class="filter-row">
+      <div class="seg-control" id="period" role="group" aria-label="Period">
+        <button type="button" data-days="30">30 days</button>
+        <button type="button" data-days="90">90 days</button>
+        <button type="button" data-days="180">180 days</button>
+        <button type="button" data-days="365">1 year</button>
+      </div>
+      <label class="field">
+        <span>From</span>
+        <input id="f-from" type="date">
+      </label>
+      <label class="field">
+        <span>To</span>
+        <input id="f-to" type="date">
+      </label>
+      <label class="field">
+        <span>Location</span>
+        <select id="f-loc"></select>
+      </label>
+      <label class="field">
+        <span>Master</span>
+        <select id="f-master"></select>
+      </label>
+      <label class="field">
+        <span>Change type</span>
+        <select id="f-type">
+          <option value="">All types</option>
+          <option>Created</option>
+          <option>Updated</option>
+          <option>Archived</option>
+        </select>
+      </label>
+      <label class="field grow">
+        <span>Search</span>
+        <input id="f-search" type="search" placeholder="Product, reference, field, value or person">
+      </label>
+      <button type="button" class="btn-ghost" id="reset">Reset</button>
+    </div>
+
+    <div class="filter-divider"><span>Narrow by product</span></div>
+
+    <div class="field">
+      <span>Segment — pick one or several</span>
+      <div class="chips" id="seg-chips" role="group" aria-label="Segments"></div>
+    </div>
+    <div class="filter-row">
+      <label class="field grow"><span>Product category</span><select id="f-lvl-1"></select></label>
+      <label class="field grow"><span>Product family</span><select id="f-lvl-2"></select></label>
+      <label class="field grow"><span>Product group</span><select id="f-lvl-3"></select></label>
+      <label class="field grow"><span>Product subgroup</span><select id="f-lvl-4"></select></label>
+    </div>
+  </section>
+
+  <!-- What is switched on right now -->
+  <nav class="crumbs" id="crumbs" aria-label="Active filters"></nav>
+
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <!-- One control decides how the pie, the stacked trend and the breakdown table are cut -->
+  <section class="slice-bar" aria-label="Slice by">
+    <span class="slice-label">Slice by</span>
+    <div class="pills" id="slice" role="group" aria-label="Slice by"></div>
+  </section>
+
+  <section class="grid-2">
+    <article class="card">
+      <header class="card-head">
+        <h2 id="donut-title">Changes by segment</h2>
+        <p id="donut-sub"></p>
+      </header>
+      <div class="donut-wrap" id="donut"></div>
+    </article>
+    <article class="card">
+      <header class="card-head">
+        <h2>Changes over time</h2>
+        <p id="trend-sub"></p>
+      </header>
+      <div id="trend"></div>
+    </article>
+  </section>
+
+  <section class="card">
+    <header class="card-head">
+      <h2>Most-changed fields</h2>
+      <p>Edits to existing records only. <span class="tag tag-sens">Sensitive</span> = price, unit, tax, HSN, accounts, or a move in the hierarchy</p>
+    </header>
+    <div class="hbars" id="by-field"></div>
+  </section>
+
+  <section class="card">
+    <header class="card-head row">
+      <div>
+        <h2 id="matrix-title">How much is changing</h2>
+        <p>Darker cells = more changes. Rows follow "Slice by"; pick what goes across.</p>
+      </div>
+      <div class="pills" id="across" role="group" aria-label="Across"></div>
+    </header>
+    <div class="table-scroll" id="matrix"></div>
+  </section>
+
+  <section class="card">
+    <header class="card-head">
+      <h2 id="drill-title">Breakdown</h2>
+      <p id="drill-sub"></p>
+    </header>
+    <div id="drill"></div>
+  </section>
+
+  <section class="card">
+    <header class="card-head row">
+      <div>
+        <h2>Change log</h2>
+        <p id="log-sub"></p>
+      </div>
+      <button type="button" class="btn-primary" id="export">Download CSV</button>
+    </header>
+    <div class="table-scroll" id="log"></div>
+    <div class="pager" id="pager"></div>
+  </section>
+
+  <footer class="foot" id="foot"></footer>
+</main>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script src="data.js"></script>
+<script src="taxonomy.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1661 @@
+{
+ "source": "FG Stock service /api/taxonomy",
+ "generated_at": "2026-11-25T07:24:52.387146+00:00",
+ "product_count": 37860,
+ "levels": [
+  "segment",
+  "family",
+  "group",
+  "subgroup"
+ ],
+ "options": {
+  "segment": [
+   {
+    "id": 20,
+    "label": "Consumable-Sales",
+    "product_count": 194
+   },
+   {
+    "id": 13,
+    "label": "Consumables",
+    "product_count": 65
+   },
+   {
+    "id": 6,
+    "label": "Equipment",
+    "product_count": 154
+   },
+   {
+    "id": 7,
+    "label": "IOL",
+    "product_count": 3186
+   },
+   {
+    "id": 8,
+    "label": "MSI",
+    "product_count": 1183
+   },
+   {
+    "id": 12,
+    "label": "Others",
+    "product_count": 15
+   },
+   {
+    "id": 9,
+    "label": "Pharma",
+    "product_count": 142
+   },
+   {
+    "id": 10,
+    "label": "Service",
+    "product_count": 3575
+   }
+  ],
+  "family": [
+   {
+    "id": 32,
+    "label": "Accessories",
+    "product_count": 167
+   },
+   {
+    "id": 64,
+    "label": "Anaesthetics",
+    "product_count": 6
+   },
+   {
+    "id": 65,
+    "label": "Anti Allergic",
+    "product_count": 5
+   },
+   {
+    "id": 66,
+    "label": "Anti Fungal",
+    "product_count": 1
+   },
+   {
+    "id": 67,
+    "label": "Anti Infective",
+    "product_count": 8
+   },
+   {
+    "id": 68,
+    "label": "Anti Infective + Anti Inflammatory",
+    "product_count": 1
+   },
+   {
+    "id": 69,
+    "label": "Anti Infective + Steroid",
+    "product_count": 9
+   },
+   {
+    "id": 70,
+    "label": "Anti Inflammatory",
+    "product_count": 6
+   },
+   {
+    "id": 71,
+    "label": "Anti Septic",
+    "product_count": 2
+   },
+   {
+    "id": 30,
+    "label": "Cat/Vit service",
+    "product_count": 1352
+   },
+   {
+    "id": 36,
+    "label": "Consumables",
+    "product_count": 1
+   },
+   {
+    "id": 72,
+    "label": "Contract Manufacturing",
+    "product_count": 18
+   },
+   {
+    "id": 73,
+    "label": "Cycloplegics",
+    "product_count": 3
+   },
+   {
+    "id": 12,
+    "label": "Diagnostic & laser",
+    "product_count": 43
+   },
+   {
+    "id": 29,
+    "label": "Diagnostic service",
+    "product_count": 1874
+   },
+   {
+    "id": 28,
+    "label": "Disposable",
+    "product_count": 68
+   },
+   {
+    "id": 13,
+    "label": "Disposable system",
+    "product_count": 21
+   },
+   {
+    "id": 15,
+    "label": "Hydrophilic",
+    "product_count": 1549
+   },
+   {
+    "id": 16,
+    "label": "Hydrophobic",
+    "product_count": 994
+   },
+   {
+    "id": 74,
+    "label": "Hypertonic",
+    "product_count": 1
+   },
+   {
+    "id": 75,
+    "label": "Immunomodulator",
+    "product_count": 2
+   },
+   {
+    "id": 76,
+    "label": "Intra Operative",
+    "product_count": 32
+   },
+   {
+    "id": 77,
+    "label": "IOP Regulators",
+    "product_count": 20
+   },
+   {
+    "id": 78,
+    "label": "Miotics",
+    "product_count": 1
+   },
+   {
+    "id": 79,
+    "label": "Mydriatics",
+    "product_count": 2
+   },
+   {
+    "id": 80,
+    "label": "Myopia",
+    "product_count": 2
+   },
+   {
+    "id": 17,
+    "label": "OPD",
+    "product_count": 40
+   },
+   {
+    "id": 18,
+    "label": "Other consumable",
+    "product_count": 363
+   },
+   {
+    "id": 24,
+    "label": "Other equipment",
+    "product_count": 1
+   },
+   {
+    "id": 87,
+    "label": "OVD",
+    "product_count": 17
+   },
+   {
+    "id": 82,
+    "label": "Pharma Accessory",
+    "product_count": 3
+   },
+   {
+    "id": 19,
+    "label": "PMMA",
+    "product_count": 622
+   },
+   {
+    "id": 31,
+    "label": "Refractive Service",
+    "product_count": 145
+   },
+   {
+    "id": 27,
+    "label": "Reusuable",
+    "product_count": 1083
+   },
+   {
+    "id": 84,
+    "label": "Steroid",
+    "product_count": 5
+   },
+   {
+    "id": 21,
+    "label": "Surgical",
+    "product_count": 6
+   },
+   {
+    "id": 22,
+    "label": "Surgical products",
+    "product_count": 26
+   },
+   {
+    "id": 85,
+    "label": "Tear Substitutes",
+    "product_count": 14
+   },
+   {
+    "id": 100,
+    "label": "Vit Accessories",
+    "product_count": 1
+   }
+  ],
+  "group": [
+   {
+    "id": 177,
+    "label": "Access",
+    "product_count": 95
+   },
+   {
+    "id": 108,
+    "label": "Accessories",
+    "product_count": 122
+   },
+   {
+    "id": 84,
+    "label": "Applanation Tonometer",
+    "product_count": 3
+   },
+   {
+    "id": 132,
+    "label": "AT IOL(HPB)",
+    "product_count": 719
+   },
+   {
+    "id": 32,
+    "label": "AT IOL(HPL)",
+    "product_count": 982
+   },
+   {
+    "id": 167,
+    "label": "Auress",
+    "product_count": 6
+   },
+   {
+    "id": 86,
+    "label": "Auto Tonometer",
+    "product_count": 3
+   },
+   {
+    "id": 33,
+    "label": "Autoref",
+    "product_count": 8
+   },
+   {
+    "id": 34,
+    "label": "B Scan",
+    "product_count": 5
+   },
+   {
+    "id": 120,
+    "label": "Blades",
+    "product_count": 50
+   },
+   {
+    "id": 119,
+    "label": "Cannulas",
+    "product_count": 15
+   },
+   {
+    "id": 163,
+    "label": "Caress",
+    "product_count": 13
+   },
+   {
+    "id": 36,
+    "label": "Chair Unit",
+    "product_count": 4
+   },
+   {
+    "id": 37,
+    "label": "Cluvr",
+    "product_count": 1
+   },
+   {
+    "id": 176,
+    "label": "Consumables",
+    "product_count": 1
+   },
+   {
+    "id": 188,
+    "label": "Control Sample",
+    "product_count": 1
+   },
+   {
+    "id": 110,
+    "label": "Direct Ophthalmoscope",
+    "product_count": 2
+   },
+   {
+    "id": 39,
+    "label": "Excimer Laser",
+    "product_count": 1
+   },
+   {
+    "id": 166,
+    "label": "Export",
+    "product_count": 1
+   },
+   {
+    "id": 30,
+    "label": "Fundus Camera",
+    "product_count": 4
+   },
+   {
+    "id": 43,
+    "label": "Green Laser",
+    "product_count": 2
+   },
+   {
+    "id": 118,
+    "label": "Handles",
+    "product_count": 3
+   },
+   {
+    "id": 178,
+    "label": "HPMC",
+    "product_count": 12
+   },
+   {
+    "id": 73,
+    "label": "I Chart",
+    "product_count": 2
+   },
+   {
+    "id": 44,
+    "label": "Imaging System",
+    "product_count": 8
+   },
+   {
+    "id": 45,
+    "label": "Implants",
+    "product_count": 10
+   },
+   {
+    "id": 89,
+    "label": "Indirect Ophthalmoscope",
+    "product_count": 2
+   },
+   {
+    "id": 189,
+    "label": "Injector & Cartridge",
+    "product_count": 8
+   },
+   {
+    "id": 90,
+    "label": "Keratometer",
+    "product_count": 1
+   },
+   {
+    "id": 184,
+    "label": "Laser Accessories",
+    "product_count": 5
+   },
+   {
+    "id": 91,
+    "label": "Lensometer",
+    "product_count": 2
+   },
+   {
+    "id": 46,
+    "label": "Microscope",
+    "product_count": 11
+   },
+   {
+    "id": 179,
+    "label": "Microscope Accessories",
+    "product_count": 6
+   },
+   {
+    "id": 130,
+    "label": "Monofocal (HPB)",
+    "product_count": 275
+   },
+   {
+    "id": 129,
+    "label": "Monofocal(HPL)",
+    "product_count": 567
+   },
+   {
+    "id": 92,
+    "label": "Motorized Surgeon Chair",
+    "product_count": 1
+   },
+   {
+    "id": 180,
+    "label": "NaHa",
+    "product_count": 5
+   },
+   {
+    "id": 48,
+    "label": "OCT",
+    "product_count": 1
+   },
+   {
+    "id": 172,
+    "label": "OEM",
+    "product_count": 18
+   },
+   {
+    "id": 75,
+    "label": "Optical Biometer",
+    "product_count": 1
+   },
+   {
+    "id": 76,
+    "label": "OT Table",
+    "product_count": 4
+   },
+   {
+    "id": 79,
+    "label": "Others",
+    "product_count": 10
+   },
+   {
+    "id": 51,
+    "label": "OVD",
+    "product_count": 6
+   },
+   {
+    "id": 95,
+    "label": "Perimeter",
+    "product_count": 2
+   },
+   {
+    "id": 52,
+    "label": "Phaco",
+    "product_count": 2
+   },
+   {
+    "id": 181,
+    "label": "Phaco Accessories",
+    "product_count": 2
+   },
+   {
+    "id": 96,
+    "label": "Phoropter",
+    "product_count": 1
+   },
+   {
+    "id": 187,
+    "label": "PLASTIC LENSES - LOOP",
+    "product_count": 2
+   },
+   {
+    "id": 165,
+    "label": "Puress",
+    "product_count": 4
+   },
+   {
+    "id": 182,
+    "label": "Refraction",
+    "product_count": 20
+   },
+   {
+    "id": 109,
+    "label": "Retinoscope",
+    "product_count": 1
+   },
+   {
+    "id": 238,
+    "label": "RetIQ ILM Forceps",
+    "product_count": 1
+   },
+   {
+    "id": 53,
+    "label": "Rigid IOL",
+    "product_count": 622
+   },
+   {
+    "id": 54,
+    "label": "Service Charges",
+    "product_count": 16
+   },
+   {
+    "id": 55,
+    "label": "Slit Lamp",
+    "product_count": 10
+   },
+   {
+    "id": 128,
+    "label": "Spare Parts",
+    "product_count": 14
+   },
+   {
+    "id": 142,
+    "label": "Spare parts-Cat/Vit",
+    "product_count": 1353
+   },
+   {
+    "id": 149,
+    "label": "Spare parts-Diagnostic",
+    "product_count": 1873
+   },
+   {
+    "id": 135,
+    "label": "Spare parts-Refractive",
+    "product_count": 145
+   },
+   {
+    "id": 56,
+    "label": "Spares",
+    "product_count": 292
+   },
+   {
+    "id": 116,
+    "label": "Stainless Steel",
+    "product_count": 779
+   },
+   {
+    "id": 98,
+    "label": "Stand",
+    "product_count": 2
+   },
+   {
+    "id": 99,
+    "label": "Streak Retinoscope",
+    "product_count": 1
+   },
+   {
+    "id": 100,
+    "label": "Surgeon Stool",
+    "product_count": 1
+   },
+   {
+    "id": 57,
+    "label": "Surgical Instruments",
+    "product_count": 31
+   },
+   {
+    "id": 156,
+    "label": "Third Party",
+    "product_count": 9
+   },
+   {
+    "id": 117,
+    "label": "Titanium",
+    "product_count": 305
+   },
+   {
+    "id": 131,
+    "label": "Topographer",
+    "product_count": 2
+   },
+   {
+    "id": 159,
+    "label": "Traded",
+    "product_count": 2
+   },
+   {
+    "id": 103,
+    "label": "Ultrasound Scan",
+    "product_count": 3
+   },
+   {
+    "id": 160,
+    "label": "Vision Chart",
+    "product_count": 9
+   },
+   {
+    "id": 58,
+    "label": "Vitrectomy",
+    "product_count": 3
+   },
+   {
+    "id": 183,
+    "label": "Vitrectomy Accessories",
+    "product_count": 3
+   },
+   {
+    "id": 31,
+    "label": "Yag Laser",
+    "product_count": 3
+   }
+  ],
+  "subgroup": [
+   {
+    "id": 550,
+    "label": "A-Scan",
+    "product_count": 1
+   },
+   {
+    "id": 832,
+    "label": "A-Scan & Pachymeter",
+    "product_count": 1
+   },
+   {
+    "id": 237,
+    "label": "A.B Scan With Ubm",
+    "product_count": 1
+   },
+   {
+    "id": 238,
+    "label": "A.B.Scan",
+    "product_count": 1
+   },
+   {
+    "id": 796,
+    "label": "AAR 7000",
+    "product_count": 1
+   },
+   {
+    "id": 797,
+    "label": "AARK 1M",
+    "product_count": 1
+   },
+   {
+    "id": 666,
+    "label": "Accessories Of Active Ophthalmic Medical Device",
+    "product_count": 6
+   },
+   {
+    "id": 240,
+    "label": "Acryfold",
+    "product_count": 259
+   },
+   {
+    "id": 548,
+    "label": "Advent Microscope",
+    "product_count": 4
+   },
+   {
+    "id": 846,
+    "label": "Appa",
+    "product_count": 52
+   },
+   {
+    "id": 798,
+    "label": "Appa 20 D",
+    "product_count": 1
+   },
+   {
+    "id": 267,
+    "label": "Appa Applanation Tonometer",
+    "product_count": 4
+   },
+   {
+    "id": 273,
+    "label": "Appa Autorefractomer",
+    "product_count": 4
+   },
+   {
+    "id": 672,
+    "label": "Appa Blade",
+    "product_count": 29
+   },
+   {
+    "id": 255,
+    "label": "Appa Fundus Camera",
+    "product_count": 1
+   },
+   {
+    "id": 259,
+    "label": "Appa Oct",
+    "product_count": 1
+   },
+   {
+    "id": 704,
+    "label": "Appavisc (Pfs)",
+    "product_count": 6
+   },
+   {
+    "id": 551,
+    "label": "Assistant Scope",
+    "product_count": 2
+   },
+   {
+    "id": 275,
+    "label": "B-Scan",
+    "product_count": 1
+   },
+   {
+    "id": 274,
+    "label": "B-Scan With UBM",
+    "product_count": 1
+   },
+   {
+    "id": 277,
+    "label": "Bipolar Coagulator",
+    "product_count": 1
+   },
+   {
+    "id": 671,
+    "label": "Blade - Samurai Edge",
+    "product_count": 15
+   },
+   {
+    "id": 552,
+    "label": "Brillant Microscope",
+    "product_count": 2
+   },
+   {
+    "id": 784,
+    "label": "BSS Solution",
+    "product_count": 5
+   },
+   {
+    "id": 799,
+    "label": "C MOUNT",
+    "product_count": 1
+   },
+   {
+    "id": 800,
+    "label": "Canon CR 2",
+    "product_count": 1
+   },
+   {
+    "id": 801,
+    "label": "Canon CR 2 Plus",
+    "product_count": 1
+   },
+   {
+    "id": 802,
+    "label": "Canon CX-1",
+    "product_count": 1
+   },
+   {
+    "id": 803,
+    "label": "Canon NCT",
+    "product_count": 1
+   },
+   {
+    "id": 848,
+    "label": "Cartridge",
+    "product_count": 8
+   },
+   {
+    "id": 726,
+    "label": "Cat/Vit Parts",
+    "product_count": 1352
+   },
+   {
+    "id": 727,
+    "label": "Cat/vit Tools",
+    "product_count": 1
+   },
+   {
+    "id": 289,
+    "label": "Chair Unit-Compact",
+    "product_count": 1
+   },
+   {
+    "id": 290,
+    "label": "Chair Unit-Elegant",
+    "product_count": 1
+   },
+   {
+    "id": 291,
+    "label": "Chair Unit-Regular",
+    "product_count": 1
+   },
+   {
+    "id": 293,
+    "label": "Cl-Uvr Rapid",
+    "product_count": 1
+   },
+   {
+    "id": 651,
+    "label": "Clamps",
+    "product_count": 22
+   },
+   {
+    "id": 296,
+    "label": "CM-T FLEX",
+    "product_count": 50
+   },
+   {
+    "id": 804,
+    "label": "Cohevisc",
+    "product_count": 3
+   },
+   {
+    "id": 553,
+    "label": "Compressor",
+    "product_count": 1
+   },
+   {
+    "id": 849,
+    "label": "Control sample",
+    "product_count": 1
+   },
+   {
+    "id": 646,
+    "label": "Corneal Scissors",
+    "product_count": 25
+   },
+   {
+    "id": 659,
+    "label": "Corneal Trephine",
+    "product_count": 37
+   },
+   {
+    "id": 653,
+    "label": "Corneoscleral Punches",
+    "product_count": 6
+   },
+   {
+    "id": 805,
+    "label": "Cryo AA2",
+    "product_count": 1
+   },
+   {
+    "id": 806,
+    "label": "Cryo AA3",
+    "product_count": 1
+   },
+   {
+    "id": 742,
+    "label": "Diagnostic Accessories",
+    "product_count": 10
+   },
+   {
+    "id": 733,
+    "label": "Diagnostic Parts",
+    "product_count": 1869
+   },
+   {
+    "id": 734,
+    "label": "Diagnostic Tools",
+    "product_count": 1
+   },
+   {
+    "id": 307,
+    "label": "Dry Eye Analyzer",
+    "product_count": 1
+   },
+   {
+    "id": 807,
+    "label": "Dry Eye Treatment",
+    "product_count": 2
+   },
+   {
+    "id": 838,
+    "label": "Dynalase",
+    "product_count": 1
+   },
+   {
+    "id": 592,
+    "label": "Dynamic 3 Step",
+    "product_count": 4
+   },
+   {
+    "id": 593,
+    "label": "Dynamic 5 Step",
+    "product_count": 3
+   },
+   {
+    "id": 557,
+    "label": "ENT Microscope",
+    "product_count": 1
+   },
+   {
+    "id": 309,
+    "label": "Equipments",
+    "product_count": 4
+   },
+   {
+    "id": 310,
+    "label": "Excimer Laser",
+    "product_count": 4
+   },
+   {
+    "id": 558,
+    "label": "Excimer Operation Table",
+    "product_count": 1
+   },
+   {
+    "id": 677,
+    "label": "Eye Drops",
+    "product_count": 2
+   },
+   {
+    "id": 785,
+    "label": "Eye Drops - Solution",
+    "product_count": 74
+   },
+   {
+    "id": 786,
+    "label": "Eye Drops - Suspension",
+    "product_count": 11
+   },
+   {
+    "id": 641,
+    "label": "Eye Mask",
+    "product_count": 1
+   },
+   {
+    "id": 657,
+    "label": "Eye Spuds Needle",
+    "product_count": 6
+   },
+   {
+    "id": 809,
+    "label": "Face frame",
+    "product_count": 1
+   },
+   {
+    "id": 311,
+    "label": "Fiber Optic Cable & Endo Probe",
+    "product_count": 1
+   },
+   {
+    "id": 644,
+    "label": "Flieringa Ophthalmic Rings",
+    "product_count": 1
+   },
+   {
+    "id": 810,
+    "label": "Fovi Lite",
+    "product_count": 1
+   },
+   {
+    "id": 811,
+    "label": "Fovi Pro",
+    "product_count": 1
+   },
+   {
+    "id": 836,
+    "label": "Fovi Rop",
+    "product_count": 1
+   },
+   {
+    "id": 850,
+    "label": "Galaxy",
+    "product_count": 50
+   },
+   {
+    "id": 319,
+    "label": "Galaxy Fold",
+    "product_count": 47
+   },
+   {
+    "id": 320,
+    "label": "Galaxy Leo",
+    "product_count": 1
+   },
+   {
+    "id": 321,
+    "label": "Galaxy Pro Orbit",
+    "product_count": 1
+   },
+   {
+    "id": 322,
+    "label": "Galaxy Robot",
+    "product_count": 2
+   },
+   {
+    "id": 325,
+    "label": "Galaxy Turbo Vit & Orbit",
+    "product_count": 1
+   },
+   {
+    "id": 812,
+    "label": "Glaufield Lite",
+    "product_count": 1
+   },
+   {
+    "id": 669,
+    "label": "Glide",
+    "product_count": 2
+   },
+   {
+    "id": 813,
+    "label": "Gonioscope",
+    "product_count": 5
+   },
+   {
+    "id": 332,
+    "label": "Green Laser-Amogh Smart",
+    "product_count": 1
+   },
+   {
+    "id": 333,
+    "label": "Green Laser-Jerico",
+    "product_count": 1
+   },
+   {
+    "id": 335,
+    "label": "Hand Held Slit Lamp",
+    "product_count": 1
+   },
+   {
+    "id": 337,
+    "label": "Heera Fold",
+    "product_count": 22
+   },
+   {
+    "id": 762,
+    "label": "Heera Lens",
+    "product_count": 25
+   },
+   {
+    "id": 753,
+    "label": "Heine",
+    "product_count": 1
+   },
+   {
+    "id": 517,
+    "label": "I-Chart HD Smart",
+    "product_count": 1
+   },
+   {
+    "id": 516,
+    "label": "I-Chart Stand",
+    "product_count": 1
+   },
+   {
+    "id": 855,
+    "label": "ILM Forceps 25 G",
+    "product_count": 1
+   },
+   {
+    "id": 340,
+    "label": "Imaging System",
+    "product_count": 1
+   },
+   {
+    "id": 815,
+    "label": "Indirect",
+    "product_count": 1
+   },
+   {
+    "id": 562,
+    "label": "Indirect & Led Indirect",
+    "product_count": 1
+   },
+   {
+    "id": 788,
+    "label": "Injection - Dye",
+    "product_count": 2
+   },
+   {
+    "id": 789,
+    "label": "Injection - PFS",
+    "product_count": 2
+   },
+   {
+    "id": 791,
+    "label": "Injection - Vials",
+    "product_count": 13
+   },
+   {
+    "id": 658,
+    "label": "Intraocular Retractor",
+    "product_count": 13
+   },
+   {
+    "id": 645,
+    "label": "Intraocular Scissors",
+    "product_count": 65
+   },
+   {
+    "id": 792,
+    "label": "Intraoperative - Vials",
+    "product_count": 2
+   },
+   {
+    "id": 353,
+    "label": "Keratometer",
+    "product_count": 1
+   },
+   {
+    "id": 660,
+    "label": "Lacrimal Dilator",
+    "product_count": 10
+   },
+   {
+    "id": 636,
+    "label": "Lacrimal Dissector",
+    "product_count": 2
+   },
+   {
+    "id": 661,
+    "label": "Lacrimal Probe",
+    "product_count": 10
+   },
+   {
+    "id": 744,
+    "label": "Laser Accessories",
+    "product_count": 4
+   },
+   {
+    "id": 354,
+    "label": "Laser Indirect Ophthalmoscope",
+    "product_count": 1
+   },
+   {
+    "id": 564,
+    "label": "Led Vision Chart",
+    "product_count": 1
+   },
+   {
+    "id": 656,
+    "label": "Lens Spoon",
+    "product_count": 12
+   },
+   {
+    "id": 357,
+    "label": "Lensometer",
+    "product_count": 2
+   },
+   {
+    "id": 359,
+    "label": "Liberty Iris Claw Lens",
+    "product_count": 51
+   },
+   {
+    "id": 360,
+    "label": "Liberty Iris Rectractor",
+    "product_count": 2
+   },
+   {
+    "id": 361,
+    "label": "Liberty Rings",
+    "product_count": 8
+   },
+   {
+    "id": 567,
+    "label": "Light Source",
+    "product_count": 1
+   },
+   {
+    "id": 654,
+    "label": "Mallet",
+    "product_count": 9
+   },
+   {
+    "id": 649,
+    "label": "Markers",
+    "product_count": 73
+   },
+   {
+    "id": 369,
+    "label": "Microscope Accessories",
+    "product_count": 1
+   },
+   {
+    "id": 372,
+    "label": "Motorised Stand",
+    "product_count": 2
+   },
+   {
+    "id": 374,
+    "label": "Multi-Diff Foldable",
+    "product_count": 58
+   },
+   {
+    "id": 375,
+    "label": "Multidiff Trifit Foldable",
+    "product_count": 39
+   },
+   {
+    "id": 758,
+    "label": "Mydria",
+    "product_count": 1
+   },
+   {
+    "id": 793,
+    "label": "Nasal Spray - Solution",
+    "product_count": 1
+   },
+   {
+    "id": 376,
+    "label": "Naspro",
+    "product_count": 77
+   },
+   {
+    "id": 377,
+    "label": "Naspro Bby Lens",
+    "product_count": 52
+   },
+   {
+    "id": 640,
+    "label": "Needle Holders",
+    "product_count": 41
+   },
+   {
+    "id": 379,
+    "label": "Non Pre-Loaded Supraphob",
+    "product_count": 81
+   },
+   {
+    "id": 652,
+    "label": "Ocular Hook / Spatula / Manipulators",
+    "product_count": 181
+   },
+   {
+    "id": 775,
+    "label": "OEM",
+    "product_count": 16
+   },
+   {
+    "id": 573,
+    "label": "Operation Table SS",
+    "product_count": 1
+   },
+   {
+    "id": 650,
+    "label": "Ophthalmic Caliper",
+    "product_count": 6
+   },
+   {
+    "id": 655,
+    "label": "Ophthalmic Curette",
+    "product_count": 9
+   },
+   {
+    "id": 639,
+    "label": "Ophthalmic Cystotome",
+    "product_count": 2
+   },
+   {
+    "id": 635,
+    "label": "Ophthalmic Knife",
+    "product_count": 18
+   },
+   {
+    "id": 638,
+    "label": "Ophthalmic Needle",
+    "product_count": 5
+   },
+   {
+    "id": 643,
+    "label": "Ophthalmic Speculum",
+    "product_count": 49
+   },
+   {
+    "id": 637,
+    "label": "Ophthalmic Surgical Cannula",
+    "product_count": 190
+   },
+   {
+    "id": 816,
+    "label": "Ophthalmoscope",
+    "product_count": 2
+   },
+   {
+    "id": 383,
+    "label": "Optical Biometer",
+    "product_count": 2
+   },
+   {
+    "id": 642,
+    "label": "Orbit Depressors",
+    "product_count": 7
+   },
+   {
+    "id": 384,
+    "label": "OT Table",
+    "product_count": 2
+   },
+   {
+    "id": 833,
+    "label": "Pachymeter",
+    "product_count": 1
+   },
+   {
+    "id": 817,
+    "label": "Panel",
+    "product_count": 1
+   },
+   {
+    "id": 664,
+    "label": "Periocular/Lacrimal Retractor, Hand-Held",
+    "product_count": 5
+   },
+   {
+    "id": 662,
+    "label": "Periosteal Elevator",
+    "product_count": 2
+   },
+   {
+    "id": 819,
+    "label": "PFS 2 ML",
+    "product_count": 5
+   },
+   {
+    "id": 820,
+    "label": "PFS 3 ML",
+    "product_count": 5
+   },
+   {
+    "id": 741,
+    "label": "Phaco Accessories",
+    "product_count": 48
+   },
+   {
+    "id": 783,
+    "label": "Phaco Consumables",
+    "product_count": 2
+   },
+   {
+    "id": 777,
+    "label": "Pharma Accessory",
+    "product_count": 1
+   },
+   {
+    "id": 795,
+    "label": "Pharma Accessory - PFS",
+    "product_count": 7
+   },
+   {
+    "id": 821,
+    "label": "Phropter Arm",
+    "product_count": 1
+   },
+   {
+    "id": 675,
+    "label": "Potec",
+    "product_count": 1
+   },
+   {
+    "id": 394,
+    "label": "Potec Autorefractometer",
+    "product_count": 1
+   },
+   {
+    "id": 715,
+    "label": "Potec(Lensometer)",
+    "product_count": 2
+   },
+   {
+    "id": 847,
+    "label": "POUCH",
+    "product_count": 2
+   },
+   {
+    "id": 395,
+    "label": "Printer",
+    "product_count": 2
+   },
+   {
+    "id": 743,
+    "label": "Refractive Accessories",
+    "product_count": 1
+   },
+   {
+    "id": 719,
+    "label": "Refractive Parts",
+    "product_count": 143
+   },
+   {
+    "id": 577,
+    "label": "Refractor",
+    "product_count": 1
+   },
+   {
+    "id": 411,
+    "label": "Reichert7-Auto Tonometer",
+    "product_count": 4
+   },
+   {
+    "id": 578,
+    "label": "Retinal Viewer",
+    "product_count": 3
+   },
+   {
+    "id": 579,
+    "label": "Retinoscope",
+    "product_count": 2
+   },
+   {
+    "id": 417,
+    "label": "RIL TORIC",
+    "product_count": 626
+   },
+   {
+    "id": 416,
+    "label": "RIL(PHAKIC)",
+    "product_count": 259
+   },
+   {
+    "id": 823,
+    "label": "Schiotz Tonometer",
+    "product_count": 2
+   },
+   {
+    "id": 665,
+    "label": "Scleral Plug",
+    "product_count": 3
+   },
+   {
+    "id": 420,
+    "label": "Single Piece Appa Lens",
+    "product_count": 163
+   },
+   {
+    "id": 421,
+    "label": "Single Piece Liberty",
+    "product_count": 201
+   },
+   {
+    "id": 581,
+    "label": "Slitlamp 2 Step",
+    "product_count": 3
+   },
+   {
+    "id": 582,
+    "label": "Slitlamp 3 Step",
+    "product_count": 2
+   },
+   {
+    "id": 583,
+    "label": "Slitlamp 5 Step",
+    "product_count": 4
+   },
+   {
+    "id": 584,
+    "label": "SLT Laser",
+    "product_count": 1
+   },
+   {
+    "id": 648,
+    "label": "Soft- Tissue Surgical Forceps, Probe – Like",
+    "product_count": 42
+   },
+   {
+    "id": 647,
+    "label": "Soft- Tissue Surgical Forceps, Tweezers – Like",
+    "product_count": 198
+   },
+   {
+    "id": 428,
+    "label": "Spares",
+    "product_count": 113
+   },
+   {
+    "id": 663,
+    "label": "Sterilization / Disinfection Containers",
+    "product_count": 19
+   },
+   {
+    "id": 433,
+    "label": "Superphob",
+    "product_count": 53
+   },
+   {
+    "id": 694,
+    "label": "Supracoat",
+    "product_count": 2
+   },
+   {
+    "id": 436,
+    "label": "Supraphob BBY Lens",
+    "product_count": 46
+   },
+   {
+    "id": 437,
+    "label": "Supraphob Lens - Preloaded",
+    "product_count": 51
+   },
+   {
+    "id": 842,
+    "label": "Supraphob Multi Piece",
+    "product_count": 44
+   },
+   {
+    "id": 435,
+    "label": "Supraphob Regen",
+    "product_count": 48
+   },
+   {
+    "id": 438,
+    "label": "Supraphob Regen Trifocal",
+    "product_count": 30
+   },
+   {
+    "id": 439,
+    "label": "Supraphob Toric",
+    "product_count": 296
+   },
+   {
+    "id": 434,
+    "label": "Supraphob-Infocus",
+    "product_count": 82
+   },
+   {
+    "id": 586,
+    "label": "Surgeon Chair",
+    "product_count": 1
+   },
+   {
+    "id": 440,
+    "label": "Surgeon Stool",
+    "product_count": 1
+   },
+   {
+    "id": 668,
+    "label": "Surgical Cannulas",
+    "product_count": 21
+   },
+   {
+    "id": 667,
+    "label": "Surgical Scissor (Knives)",
+    "product_count": 1
+   },
+   {
+    "id": 824,
+    "label": "SWAP Perimeter",
+    "product_count": 1
+   },
+   {
+    "id": 444,
+    "label": "Swiss Lens",
+    "product_count": 80
+   },
+   {
+    "id": 445,
+    "label": "Swiss Phob",
+    "product_count": 36
+   },
+   {
+    "id": 587,
+    "label": "Swiss Phob Toric",
+    "product_count": 227
+   },
+   {
+    "id": 709,
+    "label": "Topographer",
+    "product_count": 2
+   },
+   {
+    "id": 825,
+    "label": "Trail Frame",
+    "product_count": 1
+   },
+   {
+    "id": 826,
+    "label": "Trail Set",
+    "product_count": 1
+   },
+   {
+    "id": 448,
+    "label": "Truglow Microscope",
+    "product_count": 4
+   },
+   {
+    "id": 449,
+    "label": "UBM",
+    "product_count": 1
+   },
+   {
+    "id": 844,
+    "label": "Ultrasmart",
+    "product_count": 5
+   },
+   {
+    "id": 827,
+    "label": "VIAL 3 ML",
+    "product_count": 1
+   },
+   {
+    "id": 828,
+    "label": "VIAL 5 ML",
+    "product_count": 1
+   },
+   {
+    "id": 754,
+    "label": "Vision Chart",
+    "product_count": 10
+   },
+   {
+    "id": 454,
+    "label": "Vision Test",
+    "product_count": 7
+   },
+   {
+    "id": 740,
+    "label": "Vit Accessories",
+    "product_count": 47
+   },
+   {
+    "id": 782,
+    "label": "Vit Consumables",
+    "product_count": 2
+   },
+   {
+    "id": 596,
+    "label": "Volk",
+    "product_count": 2
+   },
+   {
+    "id": 459,
+    "label": "Volk Lens",
+    "product_count": 7
+   },
+   {
+    "id": 829,
+    "label": "Volk Lens (20D)",
+    "product_count": 1
+   },
+   {
+    "id": 830,
+    "label": "Volk Lens (78 D)",
+    "product_count": 1
+   },
+   {
+    "id": 831,
+    "label": "Volk Lens (90 D)",
+    "product_count": 1
+   },
+   {
+    "id": 461,
+    "label": "Yag & Slt",
+    "product_count": 1
+   },
+   {
+    "id": 463,
+    "label": "Yag Laser",
+    "product_count": 1
+   }
+  ]
+ }
+}
