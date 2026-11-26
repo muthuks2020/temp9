@@ -99,6 +99,11 @@
   function pct(n, d) { return d ? Math.round(n / d * 100) : 0; }
   function isGap(key) { return key.charAt(0) === '('; }   // "(no segment)", "(no stock held anywhere)" …
   function ymd(ms) { var d = new Date(ms); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  // Products with no segment are a gap in the data, not a segment: wherever a
+  // card is cut by segment they are left out.
+  function withSegment(list, d) {
+    return d.id === 'L0' ? list.filter(function (e) { return !isGap(d.get(e)); }) : list;
+  }
   function byName(a, b) { return isGap(a) - isGap(b) || (a.toLowerCase() < b.toLowerCase() ? -1 : 1); }
 
   // from/to window of the selected dates; offset 1 = the same length of time just before it
@@ -250,7 +255,7 @@
     var onlyNamed = state.segs.length === named.length && named.every(function (k) { return state.segs.indexOf(k) !== -1; });
     $('seg-chips').innerHTML =
       '<button type="button" class="chip' + (state.segs.length ? '' : ' on') + '" data-act="segs" data-key="" aria-pressed="' + !state.segs.length + '">All segments</button>' +
-      all.map(function (k) {
+      named.map(function (k) {
         var on = state.segs.indexOf(k) !== -1;
         return '<button type="button" class="chip' + (on ? ' on' : '') + (offer[k] ? '' : ' zero') + '" data-act="seg" data-key="' + esc(k) + '" aria-pressed="' + on + '">' +
           '<span class="sw" style="background:' + col[k] + '"></span>' + esc(k) + '<span class="n">' + num(offer[k] || 0) + '</span></button>';
@@ -335,10 +340,8 @@
     var title = 'Changes by ' + d.label.toLowerCase();
     $('donut-title').textContent = title;
     $('donut-sub').textContent = 'Click a slice or a name to filter to it';
-    // The segment pie leaves out products with no segment: they are a gap in the
-    // data, not a segment, and would otherwise be most of the circle.
+    list = withSegment(list, d);
     if (d.id === 'L0') {
-      list = list.filter(function (e) { return !isGap(d.get(e)); });
       $('donut-sub').textContent = 'Products that have a segment. Click a slice or a name to filter to it';
     }
     if (!list.length) { $('donut').innerHTML = empty(); return; }
@@ -372,6 +375,7 @@
     var step = days() > 62 ? 7 : 1;
     var n = Math.max(1, Math.ceil(days() / step));
     var w = periodWindow(0);
+    list = withSegment(list, d);
     var parts = slices(list, d);
     var slot = {};      // key -> index into parts
     parts.forEach(function (p, i) {
@@ -478,6 +482,7 @@
           '</dl>';
       }
     }
+    list = withSegment(list, d);
     $('drill-title').textContent = 'Breakdown by ' + d.label.toLowerCase();
     $('drill-sub').textContent = coverage(d, list) + 'Click a row to filter to it.';
     if (!list.length) { $('drill').innerHTML = html + empty(); return; }
@@ -560,6 +565,8 @@
       var on = a[0] === across, same = a[0] === d.id;
       return '<button type="button" class="pill' + (on ? ' on' : '') + '" data-act="across" data-key="' + a[0] + '" aria-pressed="' + on + '"' + (same ? ' disabled' : '') + '>' + a[1] + '</button>';
     }).join('');
+    list = withSegment(list, d);
+    if (across !== 'time') list = withSegment(list, dim(across));
     $('matrix-title').textContent = 'How much is changing — ' + d.label.toLowerCase() + ' by ' + (across === 'time' ? 'time' : dim(across).label.toLowerCase());
     if (!list.length) { $('matrix').innerHTML = empty(); return; }
 
@@ -637,7 +644,7 @@
           '<td class="nowrap">' + fmtDate(e.ts) + '<div class="sub">' + fmtTime(e.ts) + '</div></td>' +
           '<td>' + esc(e.name) + ' <span class="tag tag-' + (product ? 'plain' : 'hier') + '">' + e.master + '</span>' +
             '<div class="sub">' + (e.code ? '<span class="mono">' + esc(e.code) + '</span> · ' : '') +
-            esc(product ? e.path.slice(0, LEAF).join(' › ') : e.master + ' master record') + '</div></td>' +
+            esc(product ? e.path.slice(isGap(e.path[0]) ? 1 : 0, LEAF).join(' › ') : e.master + ' master record') + '</div></td>' +
           '<td>' + esc(e.field) + (e.sensitive ? ' <span class="tag tag-sens">Sensitive</span>' : '') +
             '<div><span class="old">' + esc(e.oldV) + '</span><span class="arrow">→</span><span class="new">' + esc(e.newV) + '</span></div></td>' +
           '<td><span class="tag tag-' + e.type.toLowerCase() + '">' + e.type + '</span></td>' +
