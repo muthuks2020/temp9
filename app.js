@@ -45,6 +45,7 @@
   var MASTER_ROW = 'Hierarchy records (segment, category, family, group, subgroup)';
   var PAGE_SIZE = 15;      // rows per page in the breakdown table
   var LOG_LIMIT = 20;      // newest changes shown in the change log
+  var LOG_RENAMES = 6;     // of those, rows kept for the latest name changes
 
   // Everything the view can be cut by. L0…L5 are the product levels.
   var DIMS = LEVELS.map(function (label, i) {
@@ -443,14 +444,14 @@
 
   // The two bar charts each ignore their own filter, so the other values stay
   // visible for comparison and the chosen one is marked.
-  function bars(target, parts, total, act, chosen, unit, tagFor) {
+  function bars(target, parts, total, act, chosen, unit) {
     if (!parts.length) { $(target).innerHTML = empty(); return; }
     var max = parts[0].n;
     $(target).innerHTML = parts.map(function (p) {
       var cls = chosen ? (p.key === chosen ? ' on' : ' dim') : '';
       return '<button type="button" class="hbar' + cls + '" data-act="' + act + '" data-key="' + esc(p.key) + '"' +
         ' aria-pressed="' + (p.key === chosen) + '" data-tip="' + esc(p.key) + '" data-tip-val="' + num(p.n) + ' ' + unit + ' · ' + pct(p.n, total) + '%">' +
-        '<span class="name">' + esc(p.key) + (tagFor && tagFor[p.key] ? ' <span class="tag tag-sens">Sensitive</span>' : '') + '</span>' +
+        '<span class="name">' + esc(p.key) + '</span>' +
         '<span class="track"><span class="fill" style="width:' + (p.n / max * 100) + '%;display:block"></span></span>' +
         '<span class="num">' + num(p.n) + '</span></button>';
     }).join('');
@@ -461,9 +462,7 @@
       $('by-field').innerHTML = '<div class="empty">No edits to existing records in this view — only new records.</div>';
       return;
     }
-    var sensitive = {};
-    edits.forEach(function (e) { if (e.sensitive) sensitive[e.field] = 1; });
-    bars('by-field', countBy(edits, function (e) { return e.field; }).slice(0, 8), edits.length, 'field', state.field, 'edits', sensitive);
+    bars('by-field', countBy(edits, function (e) { return e.field; }).slice(0, 8), edits.length, 'field', state.field, 'edits');
   }
 
   function renderBreakdown(list) {
@@ -622,10 +621,18 @@
   function renderLog(list) {
     // The log is a glance at the newest few, not a list to page through:
     // narrow with the filters to see others, or download the CSV for all of them.
-    var rows = list.slice(0, LOG_LIMIT);
+    // New records far outnumber renames, so the newest few would be all new
+    // products: a few rows are kept for the latest name changes in the view.
+    var renamed = list.filter(function (e) { return e.field === 'Name'; }).slice(0, LOG_RENAMES);
+    var rows = list.filter(function (e) { return renamed.indexOf(e) === -1; })
+      .slice(0, LOG_LIMIT - renamed.length).concat(renamed)
+      .sort(function (a, b) { return b.ts - a.ts; });
+    var kept = renamed.filter(function (e) { return list.indexOf(e) >= LOG_LIMIT; }).length;
     var w = periodWindow(0);
     $('log-sub').textContent = (list.length > LOG_LIMIT
-      ? 'The latest ' + LOG_LIMIT + ' of ' + num(list.length) + ' changes'
+      ? (kept ? 'The latest ' + (LOG_LIMIT - kept) + ' changes and the latest ' + kept +
+          (kept === 1 ? ' name change' : ' name changes') + ', of ' + num(list.length) + ' changes'
+        : 'The latest ' + LOG_LIMIT + ' of ' + num(list.length) + ' changes')
       : num(list.length) + (list.length === 1 ? ' change' : ' changes')) + ', ' +
       fmtDate(new Date(w[0])) + ' to ' + fmtDate(new Date(w[1] - 864e5)) + ', newest first';
 
@@ -640,13 +647,15 @@
       '</tr></thead><tbody>' +
       rows.map(function (e) {
         var product = e.master === 'Product';
+        var rename = e.field === 'Name';
         return '<tr>' +
           '<td class="nowrap">' + fmtDate(e.ts) + '<div class="sub">' + fmtTime(e.ts) + '</div></td>' +
-          '<td>' + esc(e.name) + ' <span class="tag tag-' + (product ? 'plain' : 'hier') + '">' + e.master + '</span>' +
+          '<td>' + (rename ? '<span class="old">' + esc(e.oldV) + '</span><br><span class="new">' + esc(e.newV) + '</span>' : esc(e.name)) +
+            ' <span class="tag tag-' + (product ? 'plain' : 'hier') + '">' + e.master + '</span>' +
             '<div class="sub">' + (e.code ? '<span class="mono">' + esc(e.code) + '</span> · ' : '') +
             esc(product ? e.path.slice(isGap(e.path[0]) ? 1 : 0, LEAF).join(' › ') : e.master + ' master record') + '</div></td>' +
-          '<td>' + esc(e.field) + (e.sensitive ? ' <span class="tag tag-sens">Sensitive</span>' : '') +
-            '<div><span class="old">' + esc(e.oldV) + '</span><span class="arrow">→</span><span class="new">' + esc(e.newV) + '</span></div></td>' +
+          '<td>' + (rename ? 'Name changed' : esc(e.field) +
+            '<div><span class="old">' + esc(e.oldV) + '</span><span class="arrow">→</span><span class="new">' + esc(e.newV) + '</span></div>') + '</td>' +
           '<td><span class="tag tag-' + e.type.toLowerCase() + '">' + e.type + '</span></td>' +
           '<td>' + esc(e.loc) + '</td>' +
           '<td>' + esc(e.by) + '<div class="sub">' + esc(e.dept) + (e.title ? ' · ' + esc(e.title) : '') + '</div></td></tr>';
